@@ -16,50 +16,50 @@ Items: list[HardDrive] = [
         Tower = 'A',
         Conn = 'SATA',
         Slot = 2,
-        SN = 'Z992XWLF'
+        SN = ''
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 3,
-        SN = 'YHJSRMYA'
+        SN = ''
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 4,
-        SN = 'S3TCNC0M500604'
+        SN = ''
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 5,
-        SN = 'ZR11FS39'
+        SN = ''
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 6,
-        SN = 'UGXVK01J7BANIX'
+        SN = ''
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 7,
-        SN = 'ZGY43H7A'
+        SN = ''
     ),
 
-    #HardDrive(
-    #    Tower = 'A',
-    #    Conn = 'SATA',
-    #    Slot = 8,
-    #    SN = '134605400828'
-    #),
+    HardDrive(
+        Tower = 'A',
+        Conn = 'SATA',
+        Slot = 8,
+        SN = ''
+    ),
 
     #=============================================================
     # Tower B
@@ -68,95 +68,95 @@ Items: list[HardDrive] = [
         Tower = 'B',
         Conn = 'SATA',
         Slot = 1,
-        SN = 'YHHPB2LA'
+        SN = ''
     ),
 
     HardDrive(
         Tower = 'B',
         Conn = 'SATA',
         Slot = 2,
-        SN = '6VMBAG83'
+        SN = ''
     ),
 
-    #HardDrive(
-    #    Tower = 'B',
-    #    Conn = 'SATA',
-    #    Slot = 3,
-    #    SN = ''
-    #),
+    HardDrive(
+        Tower = 'B',
+        Conn = 'SATA',
+        Slot = 3,
+        SN = ''
+    ),
 
-    #HardDrive(
-    #    Tower = 'B',
-    #    Conn = 'SATA',
-    #    Slot = 4,
-    #    SN = ''
-    #),
+    HardDrive(
+        Tower = 'B',
+        Conn = 'SATA',
+        Slot = 4,
+        SN = ''
+    ),
 
     HardDrive(
         Tower = 'B',
         Conn = 'SATA',
         Slot = 5,
-        SN = 'V8H6T9ZR'
+        SN = ''
     ),
 
     HardDrive(
         Tower = 'B',
         Conn = 'SATA',
         Slot = 6,
-        SN = 'QNVZGLRX'
+        SN = ''
     ),
 
     #=============================================================
     # Tower C
 
-    #HardDrive(
-    #    Tower = 'C',
-    #    Conn = 'SATA',
-    #    Slot = 1,
-    #    SN = ''
-    #),
+    HardDrive(
+        Tower = 'C',
+        Conn = 'SATA',
+        Slot = 1,
+        SN = ''
+    ),
 
-    #HardDrive(
-    #    Tower = 'C',
-    #    Conn = 'SATA',
-    #    Slot = 2,
-    #    SN = ''
-    #),
+    HardDrive(
+        Tower = 'C',
+        Conn = 'SATA',
+        Slot = 2,
+        SN = ''
+    ),
 
-    #HardDrive(
-    #    Tower = 'C',
-    #    Conn = 'SATA',
-    #    Slot = 3,
-    #    SN = ''
-    #),
+    HardDrive(
+        Tower = 'C',
+        Conn = 'SATA',
+        Slot = 3,
+        SN = ''
+    ),
 
-    #HardDrive(
-    #    Tower = 'C',
-    #    Conn = 'SATA',
-    #    Slot = 4,
-    #    SN = ''
-    #),
+    HardDrive(
+        Tower = 'C',
+        Conn = 'SATA',
+        Slot = 4,
+        SN = ''
+    ),
     
-    #HardDrive(
-    #    Tower = 'C',
-    #    Conn = 'SATA',
-    #    Slot = 5,
-    #    SN = ''
-    #),
+    HardDrive(
+        Tower = 'C',
+        Conn = 'SATA',
+        Slot = 5,
+        SN = ''
+    ),
 
-    #HardDrive(
-    #    Tower = 'C',
-    #    Conn = 'SATA',
-    #    Slot = 6,
-    #    SN = ''
-    #),
+    HardDrive(
+        Tower = 'C',
+        Conn = 'SATA',
+        Slot = 6,
+        SN = ''
+    ),
 
-    #HardDrive(
-    #    Tower = 'C',
-    #    Conn = 'SATA',
-    #    Slot = 7,
-    #    SN = ''
-    #),
+    HardDrive(
+        Tower = 'C',
+        Conn = 'SATA',
+        Slot = 7,
+        SN = ''
+    ),
 
     #=============================================================
     # External
