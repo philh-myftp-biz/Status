@@ -109,54 +109,54 @@ Items: list[HardDrive] = [
     #=============================================================
     # Tower C
 
-    HardDrive(
-        Tower = 'C',
-        Conn = 'SATA',
-        Slot = 1,
-        SN = ''
-    ),
+    #HardDrive(
+    #    Tower = 'C',
+    #    Conn = 'SATA',
+    #    Slot = 1,
+    #    SN = ''
+    #),
 
-    HardDrive(
-        Tower = 'C',
-        Conn = 'SATA',
-        Slot = 2,
-        SN = ''
-    ),
+    #HardDrive(
+    #    Tower = 'C',
+    #    Conn = 'SATA',
+    #    Slot = 2,
+    #    SN = ''
+    #),
 
-    HardDrive(
-        Tower = 'C',
-        Conn = 'SATA',
-        Slot = 3,
-        SN = ''
-    ),
+    #HardDrive(
+    #    Tower = 'C',
+    #    Conn = 'SATA',
+    #    Slot = 3,
+    #    SN = ''
+    #),
 
-    HardDrive(
-        Tower = 'C',
-        Conn = 'SATA',
-        Slot = 4,
-        SN = ''
-    ),
+    #HardDrive(
+    #    Tower = 'C',
+    #    Conn = 'SATA',
+    #    Slot = 4,
+    #    SN = ''
+    #),
     
-    HardDrive(
-        Tower = 'C',
-        Conn = 'SATA',
-        Slot = 5,
-        SN = ''
-    ),
+    #HardDrive(
+    #    Tower = 'C',
+    #    Conn = 'SATA',
+    #    Slot = 5,
+    #    SN = ''
+    #),
 
-    HardDrive(
-        Tower = 'C',
-        Conn = 'SATA',
-        Slot = 6,
-        SN = ''
-    ),
+    #HardDrive(
+    #    Tower = 'C',
+    #    Conn = 'SATA',
+    #    Slot = 6,
+    #    SN = ''
+    #),
 
-    HardDrive(
-        Tower = 'C',
-        Conn = 'SATA',
-        Slot = 7,
-        SN = ''
-    ),
+    #HardDrive(
+    #    Tower = 'C',
+    #    Conn = 'SATA',
+    #    Slot = 7,
+    #    SN = ''
+    #),
 
     #=============================================================
     # External
