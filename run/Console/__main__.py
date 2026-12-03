@@ -1,11 +1,12 @@
 from ... import install # Run install.py
 
 from philh_myftp_biz.terminal.tree import Tree, Printer, run_tree
-from philh_myftp_biz.pc.hardware import Device
+from philh_myftp_biz.pc.hardware import Device, HealthStatus as HS
 from philh_myftp_biz.db import Color
 from philh_myftp_biz.pc import Path
 from typing import Callable
 from .. import HS_Colors
+from ... import Items
 from . import Memory
 
 class TreeImpl(Tree):
@@ -171,6 +172,13 @@ MANAGEMENT  CONSOLE
                 else:
                     Printer.Error('ServiceMissing', serv)
 
+        @staticmethod
+        def disk() -> None:
+            """Start the selected disks"""
+            for hdd in Memory.Disks:
+                hdd.HealthStatus = HS.RUNNING
+                TreeImpl.list._hardware(Items.HardDrives, [hdd])
+
     class list:
         """List items"""
 
@@ -278,6 +286,13 @@ MANAGEMENT  CONSOLE
 
                 else:
                     Printer.Error('ServiceMissing', serv)
+
+        @staticmethod
+        def disk() -> None:
+            """Stop the selected disks"""
+            for hdd in Memory.Disks:
+                hdd.HealthStatus = HS.STOPPED
+                TreeImpl.list._hardware(Items.HardDrives, [hdd])
 
     class enable:
         """Enable items"""
