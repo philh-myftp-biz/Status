@@ -107,7 +107,7 @@ MANAGEMENT  CONSOLE
             TreeImpl.select._all(
                 rslice = rslice,
                 src = HardDrives,
-                dst = Memory.Disks
+                dst = Memory.HardDrives
             )
                  
             TreeImpl.list.disk()
@@ -133,7 +133,7 @@ MANAGEMENT  CONSOLE
             TreeImpl.select._all(
                 rslice = rslice,
                 src = VirtualDisks,
-                dst = Memory.VDisks
+                dst = Memory.VirtualDisks
             )
                  
             TreeImpl.list.vdisk()
@@ -175,7 +175,7 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def disk() -> None:
             """Start the selected disks"""
-            for hdd in Memory.Disks:
+            for hdd in Memory.HardDrives:
                 hdd.HealthStatus = HS.RUNNING
                 TreeImpl.list._hardware(Items.HardDrives, [hdd])
 
@@ -237,7 +237,7 @@ MANAGEMENT  CONSOLE
             from ...Items import HardDrives
             TreeImpl.list._hardware(
                 src = HardDrives,
-                mem = Memory.Disks
+                mem = Memory.HardDrives
             )
 
         @staticmethod
@@ -246,7 +246,7 @@ MANAGEMENT  CONSOLE
             from ...Items import VirtualDisks
             TreeImpl.list._hardware(
                 src = VirtualDisks,
-                mem = Memory.VDisks
+                mem = Memory.VirtualDisks
             )
 
         @staticmethod
@@ -290,7 +290,7 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def disk() -> None:
             """Stop the selected disks"""
-            for hdd in Memory.Disks:
+            for hdd in Memory.HardDrives:
                 hdd.HealthStatus = HS.STOPPED
                 TreeImpl.list._hardware(Items.HardDrives, [hdd])
 

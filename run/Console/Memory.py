@@ -4,11 +4,11 @@ Services= Items.Services.copy()
 
 Modules= Items.Modules.copy()
 
-Disks = Items.HardDrives.copy()
+HardDrives = Items.HardDrives.copy()
 
 PCIeCards = Items.PCIeCards.copy()
 
-VDisks = Items.VirtualDisks.copy()
+VirtualDisks = Items.VirtualDisks.copy()
 
 Towers = Items.Towers.copy()
 
