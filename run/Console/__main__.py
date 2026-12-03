@@ -35,14 +35,13 @@ MANAGEMENT  CONSOLE
         - Week    | Scheduled Weekly
         - Startup | Runs at Startup
         """
-        from ...Items import Modules
 
         Printer.RunFile(
             path = f"C:/Scripts/run/{script}.py",
             args = args
         )
         
-        Modules[0].run(
+        Items.Modules[0].run(
             'vbs/run', script.title(), 
             'True', # VISIBLE
             *args
@@ -76,11 +75,10 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def service(rslice:str) -> None:
             """Select services (Ex: select service 1,3)"""
-            from ...Items import Services
 
             TreeImpl.select._all(
                 rslice = rslice,
-                src = Services,
+                src = Items.Services,
                 dst = Memory.Services
             )
                  
@@ -89,11 +87,10 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def module(rslice:str) -> None:
             """Select modules (Ex: select module ..5)"""
-            from ...Items import Modules
 
             TreeImpl.select._all(
                 rslice = rslice,
-                src = Modules,
+                src = Items.Modules,
                 dst = Memory.Modules
             )
                  
@@ -102,11 +99,10 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def disk(rslice:str) -> None:
             """Select hard drives"""
-            from ...Items import HardDrives
 
             TreeImpl.select._all(
                 rslice = rslice,
-                src = HardDrives,
+                src = Items.HardDrives,
                 dst = Memory.HardDrives
             )
                  
@@ -115,11 +111,10 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def pcie(rslice:str) -> None:
             """Select pcie cards"""
-            from ...Items import PCIeCards
 
             TreeImpl.select._all(
                 rslice = rslice,
-                src = PCIeCards,
+                src = Items.PCIeCards,
                 dst = Memory.PCIeCards
             )
                  
@@ -128,11 +123,10 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def vdisk(rslice:str) -> None:
             """Select virtual disks"""
-            from ...Items import VirtualDisks
 
             TreeImpl.select._all(
                 rslice = rslice,
-                src = VirtualDisks,
+                src = Items.VirtualDisks,
                 dst = Memory.VirtualDisks
             )
                  
@@ -141,11 +135,10 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def tower(rslice:str) -> None:
             """Select towers"""
-            from ...Items import Towers
 
             TreeImpl.select._all(
                 rslice = rslice,
-                src = Towers,
+                src = Items.Towers,
                 dst = Memory.Towers
             )
                  
@@ -199,7 +192,6 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def service() -> None:
             """Get a list of selected services"""
-            from ...Items import Services
 
             for serv in Memory.Services:
 
@@ -207,7 +199,7 @@ MANAGEMENT  CONSOLE
                 ENABLED: str = (' Enabled' if serv.enabled else 'Disabled')
 
                 Printer.xitem(
-                    x = Services.index(serv), 
+                    x = Items.Services.index(serv), 
                     tag = f'{RUNNING}, {ENABLED}',
                     color = {
                         (1, 1): Color.GREEN,
@@ -221,11 +213,9 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def module() -> None:
             """Get a list of selected modules"""
-            from ...Items import Modules
-
             for mod in Memory.Modules:
                 Printer.xitem(
-                    x = Modules.index(mod),
+                    x = Items.Modules.index(mod),
                     tag = (' Exists' if mod.exists else 'Missing'),
                     color = (Color.GREEN if mod.exists else Color.RED),
                     val = mod.path,
@@ -234,36 +224,32 @@ MANAGEMENT  CONSOLE
         @staticmethod
         def disk() -> None:
             """Get a list of selected hard drives"""
-            from ...Items import HardDrives
             TreeImpl.list._hardware(
-                src = HardDrives,
+                src = Items.HardDrives,
                 mem = Memory.HardDrives
             )
 
         @staticmethod
         def vdisk() -> None:
             """Get a list of selected virtual disks"""
-            from ...Items import VirtualDisks
             TreeImpl.list._hardware(
-                src = VirtualDisks,
+                src = Items.VirtualDisks,
                 mem = Memory.VirtualDisks
             )
 
         @staticmethod
         def pcie() -> None:
             """Get a list of selected pcie cards"""
-            from ...Items import PCIeCards
             TreeImpl.list._hardware(
-                src = PCIeCards,
+                src = Items.PCIeCards,
                 mem = Memory.PCIeCards
             )
 
         @staticmethod
         def tower() -> None:
             """Get a list of selected towers"""
-            from ...Items import Towers
             TreeImpl.list._hardware(
-                src = Towers,
+                src = Items.Towers,
                 mem = Memory.Towers
             )
 
