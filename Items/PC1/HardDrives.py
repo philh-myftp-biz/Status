@@ -16,49 +16,49 @@ Items: list[HardDrive] = [
         Tower = 'A',
         Conn = 'SATA',
         Slot = 2,
-        SN = ''
+        SN = 'YHKPSRSA'
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 3,
-        SN = ''
+        SN = 'YHKK76GG'
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 4,
-        SN = ''
+        SN = 'S3TCNC0M500604'
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 5,
-        SN = ''
+        SN = 'ZR11FS39'
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 6,
-        SN = ''
+        SN = 'WXG2A70DPXK5'
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 7,
-        SN = ''
+        SN = 'ZGY43H7A'
     ),
 
     HardDrive(
         Tower = 'A',
         Conn = 'SATA',
         Slot = 8,
-        SN = ''
+        SN = 'UGXVK01J7BANIX'
     ),
 
     #=============================================================
