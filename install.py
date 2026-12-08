@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Phil Hunt
 
 try:
     import philh_myftp_biz # pyright: ignore[reportUnusedImport]

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from philh_myftp_biz.modules import Module
 
 Items = [

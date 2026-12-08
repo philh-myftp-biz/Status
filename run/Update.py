@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from subprocess import run
 from sys import executable
 

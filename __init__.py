@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from git.exc import InvalidGitRepositoryError
 from philh_myftp_biz.modules import Repo
 from philh_myftp_biz.terminal import Log

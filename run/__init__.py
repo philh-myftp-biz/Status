@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from philh_myftp_biz.pc.hardware import HealthStatus as HS
 from philh_myftp_biz.pc.hardware import HardDrive
 from philh_myftp_biz.terminal import Log

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from ..Items import VirtualDisks, HardDrives, PCIeCards, Services, Towers, Item
 from philh_myftp_biz.pc.hardware import HealthStatus as HS
 from philh_myftp_biz.terminal import cls, print

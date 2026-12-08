@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from philh_myftp_biz.process.SysTask import rscan
 from philh_myftp_biz.terminal import Log
 from philh_myftp_biz.pc import loc

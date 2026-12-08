@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from philh_myftp_biz.web.driver import Driver
 from philh_myftp_biz.terminal import Log
 from philh_myftp_biz.time import now

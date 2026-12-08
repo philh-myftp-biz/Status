@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from philh_myftp_biz.web import FirewallException
 from philh_myftp_biz.process import SysTask
 from .. import alert, shutdown, main_repo

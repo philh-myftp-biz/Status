@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Phil Hunt
 
 $Credential = Get-Credential `
     -UserName "$env:USERDOMAIN\$env:USERNAME" `

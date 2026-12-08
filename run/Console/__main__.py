@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from ... import install # Run install.py
 
 from philh_myftp_biz.terminal.tree import Tree, Printer, run_tree
