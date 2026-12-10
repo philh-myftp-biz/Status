@@ -10,6 +10,7 @@ from typing import Callable
 from .. import HS_Colors
 from ... import Items
 from . import Memory
+import faulthandler
 
 class TreeImpl(Tree):
     """
@@ -285,6 +286,9 @@ MANAGEMENT  CONSOLE
     class enable:
         """Enable items"""
 
+        debug = faulthandler.enable
+        """Enable faulthandler debugger"""
+
         @staticmethod
         def service() -> None:
             """Enable the selected services"""
@@ -307,6 +311,9 @@ MANAGEMENT  CONSOLE
 
     class disable:
         """Disable items"""
+
+        debug = faulthandler.disable
+        """Disable faulthandler debugger"""
 
         @staticmethod
         def service() -> None:
