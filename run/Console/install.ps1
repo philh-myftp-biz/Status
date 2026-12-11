@@ -1,9 +1,11 @@
 # Copyright (c) 2026 Phil Hunt
 
+$bat = (Get-Item "$PSScriptRoot\..\..\run.bat").FullName
+
 $profileData = @{
     profiles = @(
         [PSCustomObject]@{
-            commandline       = "C:\Scripts\run.bat run.Console"
+            commandline       = "`"$bat`" run.Console"
             elevate           = $false
             guid              = "{43e925b0-daa4-4138-ab4a-fc706c9b2a50}"
             hidden            = $false

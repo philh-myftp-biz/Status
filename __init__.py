@@ -6,15 +6,16 @@ from philh_myftp_biz.terminal import Log
 from philh_myftp_biz.web import URL
 from philh_myftp_biz.pc import NAME
 from warnings import filterwarnings
-from .run.Api import get_data
+from philh_myftp_biz.pc import Path
 from typing import Literal
 from subprocess import run
 from sys import executable
-from . import Items
 
 filterwarnings("ignore", category=RuntimeWarning, message=".*found in sys.modules.*")
 
 IS_SERVER: bool = (NAME == 'PC-1')
+
+this = Path(__file__).parent
 
 try:
     main_repo = Repo('E:/')
@@ -28,6 +29,7 @@ def shutdown(
     m: Literal['s', 'r'],
     t: str,
 ) -> None:
+    from . import Items
 
     # Show Prompt to abort shutdown
     Items.Modules[0].start('vbs/abort')
@@ -42,6 +44,8 @@ def shutdown(
 _alert_url = URL("https://script.google.com/macros/s/AKfycbxLMSyiCEk5D2l7UmPUAzLVJ1BbGoRryuoiP718py2xJDD2fSM1GW4GDhuYqdHVH_EbtQ/exec")
 
 def alert(msg:str, items:bool) -> None:
+    from .run.Api import get_data
+    from . import Items
 
     Log.MAIN(msg)
 

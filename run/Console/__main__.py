@@ -5,8 +5,8 @@ from philh_myftp_biz.pc.hardware import Device, HealthStatus as HS
 from philh_myftp_biz.db import Color
 from philh_myftp_biz.pc import Path
 from typing import Callable
+from ... import Items, this
 from .. import HS_Colors
-from ... import Items
 from . import Memory
 import faulthandler
 
@@ -38,7 +38,7 @@ MANAGEMENT  CONSOLE
         """
 
         Printer.RunFile(
-            path = f"C:/Scripts/run/{script}.py",
+            path = this.child(f"/run/{script}.py").path,
             args = args
         )
         

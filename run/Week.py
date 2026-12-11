@@ -3,15 +3,15 @@
 from philh_myftp_biz.modules import Service
 from philh_myftp_biz.terminal import Log
 from philh_myftp_biz.pc import Path
+from .. import IS_SERVER, this
 from itertools import chain
-from .. import IS_SERVER
 
 # =================================================================================
 # HIDE ITEMS
 
 def paths():
     yield from chain(
-        Path('C:/Scripts/').descendants,
+        this.descendants,
         Path('C:/Users/').descendants,
         Path('E:/').descendants
     )

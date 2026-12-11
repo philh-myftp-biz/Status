@@ -10,8 +10,12 @@
 
 '=======================================================
 
+Set fso = CreateObject("Scripting.FileSystemObject")
+dp0 = fso.GetParentFolderName(WScript.ScriptFullName)
+bat = fso.GetAbsolutePathName(dp0 & "\..\run.bat")
+
 ' Get Method Name from first arguement
-CMD = "C:\Scripts\run.bat run." & WScript.Arguments(0)
+CMD = """" & bat & """ run." & WScript.Arguments(0)
 
 '=======================================================
 ' VISIBLE [POSITIONAL ARG]

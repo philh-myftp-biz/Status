@@ -3,6 +3,7 @@
 from philh_myftp_biz.pc import NAME, Path
 from philh_myftp_biz.terminal import Log
 from importlib import import_module
+from .. import this
 
 from philh_myftp_biz.pc.hardware import HardDrive, PCIeCard, VirtualDisk, Tower
 from philh_myftp_biz.modules import Module, Service
@@ -42,11 +43,11 @@ def __getattr__(name:str) -> list[Item]:
             )
 
         case 'Services':
-            _dir = Path('C:/Scripts/Services/')
+            _dir = this.child('/Services/')
             items += [Service(d) for d in _dir.children if d.is_dir and d.name[0]!='_']
 
         case 'Modules':
-            items.insert(0, Module('C:/Scripts/'))
+            items.insert(0, Module(this))
 
         case 'Towers':
             for t in items:

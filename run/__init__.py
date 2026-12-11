@@ -5,12 +5,15 @@ from philh_myftp_biz.pc.hardware import HardDrive
 from philh_myftp_biz.terminal import Log
 from philh_myftp_biz.db import Color
 from logger2 import VERBOSE
-from .. import Items
 
 def process_HardDrives(
     v: int = 1, 
-    hdds: list[HardDrive] = Items.HardDrives
+    hdds: list[HardDrive] = None
 ):
+    from .. import Items
+
+    if hdds is None:
+        hdds = Items.HardDrives
 
     VERBOSE.value = v
 

@@ -3,8 +3,9 @@
 ' Create a new Shell Object
 Set Shell = WScript.CreateObject("WScript.Shell")
 
-' CD to the script directory
-Shell.CurrentDirectory = "C:\Scripts\Services"
+Set fso = CreateObject("Scripting.FileSystemObject")
+dp0 = fso.GetParentFolderName(WScript.ScriptFullName)
+bat = fso.GetAbsolutePathName(dp0 & "\..\..\run.bat")
 
 ' Run the command
-Shell.run "python -m CPU_Balancer", 0, 0
+Shell.run """" & bat & """ Services.CPU_Balancer", 0, 0

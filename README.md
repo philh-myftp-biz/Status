@@ -4,12 +4,13 @@
 
 ### Installation
 
-1. Clone repository to *C* drive \
-    `git clone https://github.com/philh-myftp-biz/Status C:\Scripts`
+1. Clone and enter the repository \
+    `git clone https://github.com/philh-myftp-biz/Status`
+    `cd Status`
 <br>
 
 2. Open the Console \
-    `& "C:\Scripts\run.bat" "run.Console"`
+    `.\run.bat "run.Console"`
 <br>
 
 ---
@@ -19,8 +20,8 @@
     `$hostname = ($env:COMPUTERNAME -replace '-', '')`
 <br>
 
-2. Open the *Items* folder in Explorer \
-    `Set-Location "C:\Scripts\Items\"`
+2. Open the *Items* folder \
+    `cd Items`
 <br>
 
 3. Copy the *PC1* configuration folder \
