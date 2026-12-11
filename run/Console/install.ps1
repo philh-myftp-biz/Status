@@ -3,13 +3,13 @@
 $profileData = @{
     profiles = @(
         [PSCustomObject]@{
-            commandline       = "python -m Scripts.run.Console"
+            commandline       = "C:\Scripts\run.bat run.Console"
             elevate           = $false
             guid              = "{43e925b0-daa4-4138-ab4a-fc706c9b2a50}"
             hidden            = $false
             icon              = [char]0xE770 
             name              = "Phil's Console"
-            startingDirectory = "C:\"
+            startingDirectory = $null
         }
     )
 }

@@ -8,12 +8,9 @@
     `git clone https://github.com/philh-myftp-biz/Status C:\Scripts`
 <br>
 
-2. Add Console Profile to Windows Terminal \
-    `& "C:\Scripts\Utils\Console\install.ps1"`
+2. Open the Console \
+    `& "C:\Scripts\run.bat" "run.Console"`
 <br>
-
-3. Activate Scheduled Tasks \
-    `& "C:\Scripts\schtasks\install.ps1"`
 
 ---
 ### Configuration

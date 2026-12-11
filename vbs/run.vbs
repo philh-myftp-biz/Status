@@ -11,7 +11,7 @@
 '=======================================================
 
 ' Get Method Name from first arguement
-CMD = "python.exe -m Scripts.run." & WScript.Arguments(0)
+CMD = "C:\Scripts\run.bat run." & WScript.Arguments(0)
 
 '=======================================================
 ' VISIBLE [POSITIONAL ARG]
@@ -35,8 +35,6 @@ end if
 
 ' Create a new Shell Object
 Set Shell = CreateObject("WScript.Shell")
-
-Shell.CurrentDirectory = "C:\"
 
 Shell.Run CMD, Visible, 0
 
