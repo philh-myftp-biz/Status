@@ -1,7 +1,5 @@
 # Copyright (c) 2026 Phil Hunt
 
-from .. import install # Run install.py
-
 from philh_myftp_biz.pc import NAME, Path
 from philh_myftp_biz.terminal import Log
 from importlib import import_module

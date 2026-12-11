@@ -1,7 +1,5 @@
 # Copyright (c) 2026 Phil Hunt
 
-from ... import install # Run install.py
-
 from philh_myftp_biz.terminal.tree import Tree, Printer, run_tree
 from philh_myftp_biz.pc.hardware import Device, HealthStatus as HS
 from philh_myftp_biz.db import Color
