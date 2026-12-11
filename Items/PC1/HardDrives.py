@@ -84,7 +84,7 @@ Items: list[HardDrive] = [
         Tower = 'B',
         Conn = 'SATA',
         Slot = 3,
-        SN = '48DUTFMDT'
+        SN = '48DUTFMDT95F'
     ),
 
     HardDrive(
