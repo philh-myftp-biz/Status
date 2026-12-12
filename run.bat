@@ -3,15 +3,21 @@
 
 for %%I in ("%~dp0.") do set "DirName=%%~nxI"
 
-if not exist "%~dp0\.venv\Scripts\activate.bat" (
-
-    python -m venv "%~dp0\.venv"
+if "%1"=="install" (
 
     powershell -File "%~dp0\run\Console\install.ps1"
 
     powershell -File "%~dp0\schtasks\install.ps1"
 
+    exit /b 0
 )
+
+if not exist "%~dp0\.venv\Scripts\activate.bat" (
+
+    python -m venv "%~dp0\.venv"
+
+)
+
 call "%~dp0\.venv\Scripts\activate.bat"
 
 pip install -r "%~dp0\requirements.txt"

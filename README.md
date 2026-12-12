@@ -9,8 +9,8 @@
     `cd Status`
 <br>
 
-2. Open the Console \
-    `.\run.bat "run.Console"`
+2. Run the install command \
+    `.\run.bat install`
 <br>
 
 ---
