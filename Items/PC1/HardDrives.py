@@ -35,19 +35,19 @@ Items: list[HardDrive] = [
         SN = 'S3TCNC0M500604'
     ),
 
-    HardDrive(
-        Tower = 'A',
-        Conn = 'SATA',
-        Slot = 5,
-        SN = 'ZR11FS39'
-    ),
+    #HardDrive(
+    #    Tower = 'A',
+    #    Conn = 'SATA',
+    #    Slot = 5,
+    #    SN = 'ZR11FS39'
+    #),
 
-    HardDrive(
-        Tower = 'A',
-        Conn = 'SATA',
-        Slot = 6,
-        SN = 'WXG2A70DPXK5'
-    ),
+    #HardDrive(
+    #    Tower = 'A',
+    #    Conn = 'SATA',
+    #    Slot = 6,
+    #    SN = 'WXG2A70DPXK5'
+    #),
 
     HardDrive(
         Tower = 'A',
@@ -105,7 +105,7 @@ Items: list[HardDrive] = [
         Tower = 'B',
         Conn = 'SATA',
         Slot = 6,
-        SN = 'QNVZGLRX'
+        SN = 'Z992XWLF'
     ),
 
     #=============================================================
