@@ -1,11 +1,11 @@
 # Copyright (c) 2026 Phil Hunt
 
 from philh_myftp_biz.web import FirewallException
-from philh_myftp_biz.process import SysTask
+from philh_myftp_biz.process import Process
 from .. import alert, shutdown, main_repo
 from philh_myftp_biz.terminal import Log
-from philh_myftp_biz import VERBOSE
 from . import process_HardDrives
+from logger2 import VERBOSE
 from .. import Items
 
 # ===============================================================================================================
@@ -50,7 +50,8 @@ FirewallException('SSH').set(22)
 # ===============================================================================================================
 
 # Remove the 'Nvidia Display Manager' Popup
-SysTask("*NVDisplay*").stop()
+for proc in Process.from_name("*NVDisplay*"):
+    proc.stop()
 
 # If any virtual disks are missing
 if any(not d.Connected for d in Items.VirtualDisks):

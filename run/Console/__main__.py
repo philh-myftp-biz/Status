@@ -60,11 +60,11 @@ MANAGEMENT  CONSOLE
             src: list, 
             dst: list
         ) -> None:
-            from philh_myftp_biz.text import to_slice
+            from philh_myftp_biz.json.getter import SliceGetter
 
             dst.clear()
 
-            for slice in to_slice(rslice):
+            for slice in SliceGetter.from_string(rslice):
 
                 _mod = src[slice]
 
