@@ -4,8 +4,8 @@
 Set Shell = WScript.CreateObject("WScript.Shell")
 
 Set fso = CreateObject("Scripting.FileSystemObject")
-dp0 = fso.GetParentFolderName(WScript.ScriptFullName)
-bat = fso.GetAbsolutePathName(dp0 & "\..\..\run.bat")
+Shell.CurrentDirectory = fso.GetParentFolderName(WScript.ScriptFullName)
 
 ' Run the command
-Shell.run """" & bat & """ Services.CPU_Balancer", 0, 0
+Shell.run "Run.bat", 0, 0
+
