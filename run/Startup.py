@@ -51,7 +51,7 @@ FirewallException('SSH').set(22)
 
 # Remove the 'Nvidia Display Manager' Popup
 for proc in Process.from_name("*NVDisplay*"):
-    proc.stop()
+    proc.kill()
 
 # If any virtual disks are missing
 if any(not d.Connected for d in Items.VirtualDisks):
