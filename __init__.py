@@ -7,8 +7,8 @@ from philh_myftp_biz.web import URL
 from philh_myftp_biz.pc import NAME
 from warnings import filterwarnings
 from philh_myftp_biz.pc import Path
+from subprocess import run as _run
 from typing import Literal
-from subprocess import run
 from sys import executable
 
 filterwarnings("ignore", category=RuntimeWarning, message=".*found in sys.modules.*")
@@ -23,7 +23,7 @@ except (FileNotFoundError, InvalidGitRepositoryError):
     main_repo = None
 
 def pip(*args) -> None:
-    run([executable, '-m', 'pip', *args])
+    _run([executable, '-m', 'pip', *args])
 
 def shutdown(
     m: Literal['s', 'r'],
@@ -35,7 +35,7 @@ def shutdown(
     Items.Modules[0].start('vbs/abort')
 
     # Restart the Server
-    run([
+    _run([
         'shutdown',
         '/'+m,
         '/t', t
