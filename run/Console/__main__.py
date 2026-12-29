@@ -336,19 +336,6 @@ MANAGEMENT  CONSOLE
 
             TreeImpl.list.service()
 
-    class logs:
-        """Open items' logs"""
-
-        @staticmethod
-        def service() -> None:
-            """Open the logs for the selected services"""
-            from philh_myftp_biz.process import RunHidden
-
-            for serv in Memory.Services:
-                if serv.logfile:
-                    Printer.RunFile(serv.logfile)
-                    RunHidden('code', serv.logfile)
-
     class explore:
         """Open items in file explorer"""
 
