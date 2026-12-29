@@ -2,10 +2,10 @@
 
 from philh_myftp_biz.terminal.tree import Tree, Printer, run_tree
 from philh_myftp_biz.pc.hardware import Device, HealthStatus as HS
+from ... import Items, this, wscript
 from philh_myftp_biz.db import Color
 from philh_myftp_biz.pc import Path
 from typing import Callable
-from ... import Items, this
 from .. import HS_Colors
 from . import Memory
 import faulthandler
@@ -42,7 +42,7 @@ MANAGEMENT  CONSOLE
             args = args
         )
         
-        Items.Modules[0].run(
+        wscript(
             'vbs/run', script.title(), 
             'True', # VISIBLE
             *args
@@ -84,18 +84,6 @@ MANAGEMENT  CONSOLE
             )
                  
             TreeImpl.list.service()
-
-        @staticmethod
-        def module(rslice:str) -> None:
-            """Select modules (Ex: select module ..5)"""
-
-            TreeImpl.select._all(
-                rslice = rslice,
-                src = Items.Modules,
-                dst = Memory.Modules
-            )
-                 
-            TreeImpl.list.module()
 
         @staticmethod
         def disk(rslice:str) -> None:
@@ -212,17 +200,6 @@ MANAGEMENT  CONSOLE
                 )
 
         @staticmethod
-        def module() -> None:
-            """Get a list of selected modules"""
-            for mod in Memory.Modules:
-                Printer.xitem(
-                    x = Items.Modules.index(mod),
-                    tag = (' Exists' if mod.exists else 'Missing'),
-                    color = (Color.GREEN if mod.exists else Color.RED),
-                    val = mod.path,
-                )
-
-        @staticmethod
         def disk() -> None:
             """Get a list of selected hard drives"""
             TreeImpl.list._hardware(
@@ -297,16 +274,6 @@ MANAGEMENT  CONSOLE
 
             TreeImpl.list.service()
 
-        @staticmethod
-        def module() -> None:
-            """Setup dependencies for the selected modules"""
-
-            for mod in Memory.Modules:
-
-                print(f'Enabling: {mod}')
-                
-                mod.install(False)
-
     class disable:
         """Disable items"""
 
@@ -350,11 +317,6 @@ MANAGEMENT  CONSOLE
         def service() -> None:
             """Open the selected services in file explorer"""
             TreeImpl.explore._open(Memory.Services)
-
-        @staticmethod
-        def module() -> None:
-            """Open the selected modules in file explorer"""
-            TreeImpl.explore._open(Memory.Modules)
 
     @staticmethod
     def name() -> None:

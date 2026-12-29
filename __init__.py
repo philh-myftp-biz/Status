@@ -1,13 +1,13 @@
 # Copyright (c) 2026 Phil Hunt
 
 from git.exc import InvalidGitRepositoryError
+from subprocess import run as _run, Popen
 from philh_myftp_biz.modules import Repo
 from philh_myftp_biz.terminal import Log
 from philh_myftp_biz.web import URL
 from philh_myftp_biz.pc import NAME
 from warnings import filterwarnings
 from philh_myftp_biz.pc import Path
-from subprocess import run as _run
 from typing import Literal
 from sys import executable
 
@@ -25,14 +25,19 @@ except (FileNotFoundError, InvalidGitRepositoryError):
 def pip(*args) -> None:
     _run([executable, '-m', 'pip', *args])
 
+def wscript(*args:str):
+    return Popen(
+        ['wscript', *args],
+        cwd = this.path,
+    )
+
 def shutdown(
     m: Literal['s', 'r'],
     t: str,
 ) -> None:
-    from . import Items
 
     # Show Prompt to abort shutdown
-    Items.Modules[0].start('vbs/abort')
+    wscript('vbs/abort')
 
     # Restart the Server
     _run([
@@ -50,7 +55,7 @@ def alert(msg:str, items:bool) -> None:
     Log.MAIN(msg)
 
     # Show Alert Box
-    Items.Modules[0].start('vbs/alert', msg)
+    wscript('vbs/alert', msg)
 
     if IS_SERVER:
 

@@ -6,16 +6,15 @@ from importlib import import_module
 from .. import this
 
 from philh_myftp_biz.pc.hardware import HardDrive, PCIeCard, VirtualDisk, Tower
-from philh_myftp_biz.modules import Module, Service
+from philh_myftp_biz.modules.Service import Service
 
 VirtualDisks: list[VirtualDisk]
 HardDrives: list[HardDrive]
 PCIeCards: list[PCIeCard]
 Services: list[Service]
-Modules: list[Module]
 Towers: list[Tower]
 
-type Item = (VirtualDisk | HardDrive | PCIeCard | Service | Module | Tower)
+type Item = (VirtualDisk | HardDrive | PCIeCard | Service | Tower)
 
 _cache: dict[str, list[Item]] = {}
 
@@ -45,9 +44,6 @@ def __getattr__(name:str) -> list[Item]:
         case 'Services':
             _dir = this.child('/Services/')
             items += [Service(d) for d in _dir.children if d.is_dir and d.name[0]!='_']
-
-        case 'Modules':
-            items.insert(0, Module(this))
 
         case 'Towers':
             for t in items:

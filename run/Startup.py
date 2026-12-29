@@ -64,19 +64,6 @@ else:
     alert('Startup Complete', items=True)
 
     #==============
-    # Modules
-
-    Log.INFO('Installing Modules')
-
-    # Iter through all main modules
-    for mod in Items.Modules:
-
-        Log.VERB(f'Installing Module: {mod}')
-
-        # Install/Update all dependencies
-        mod.install(show=VERBOSE)
-
-    #==============
     # Services
     
     Log.INFO('Starting Services')

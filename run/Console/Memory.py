@@ -4,8 +4,6 @@ from ... import Items
 
 Services= Items.Services.copy()
 
-Modules= Items.Modules.copy()
-
 HardDrives = Items.HardDrives.copy()
 
 PCIeCards = Items.PCIeCards.copy()
