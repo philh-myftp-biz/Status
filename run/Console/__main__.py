@@ -145,11 +145,9 @@ MANAGEMENT  CONSOLE
                 if serv.exists:
 
                     Printer.RunFile(
-                        path = serv.file('Start'),
+                        path = serv.start(force=True)[0],
                         args = serv.args
                     )
-
-                    serv.start(force=True)
 
                 else:
                     Printer.Error('ServiceMissing', serv)
@@ -306,17 +304,14 @@ MANAGEMENT  CONSOLE
     class explore:
         """Open items in file explorer"""
 
-        def _open(items:list[Path]) -> None:
-            from philh_myftp_biz.process import RunHidden
-
-            for i in items:
-                Printer.RunFile(i.path)
-                RunHidden('explorer.exe', i.wpath)
-
         @staticmethod
         def service() -> None:
+            from philh_myftp_biz.process import RunHidden
             """Open the selected services in file explorer"""
-            TreeImpl.explore._open(Memory.Services)
+
+            for i in Memory.Services:
+                Printer.RunFile(i.Name)
+                RunHidden('explorer.exe', i.path.wpath)
 
     @staticmethod
     def name() -> None:
